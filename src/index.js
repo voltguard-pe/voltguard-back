@@ -26,6 +26,7 @@ import voltageEventRoute from "./routes/voltageEvent.route.js";
 import billComparisons, { UPLOAD_DIR } from "./routes/Billcomparisons.js";
 import spatZipImportRoute from "./routes/spatZipImport.route.js";
 import solarThermographyRoute from './routes/solarThermography.route.js';
+import tariffAnalysisRoute from "./routes/tariffAnalysis.route.js";
 
 dotenv.config();
 
@@ -89,6 +90,7 @@ app.use("/api/v1/thermography", thermographyRoute);
 app.use("/api/v1/voltage-events", voltageEventRoute);
 app.use("/api/v1/spat", spatZipImportRoute);
 app.use("/api/v1/solar-thermography", solarThermographyRoute);
+app.use("/api/v1/tariff-analysis", tariffAnalysisRoute);
 
 const PORT = process.env.PORT || 5080;
 
